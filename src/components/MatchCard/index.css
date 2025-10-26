@@ -1,0 +1,53 @@
+.matchDetails-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #1e293b;
+  border-radius: 16px;
+  list-style-type: none;
+  width: 45%;
+  margin: 20px;
+}
+
+.competingTeamLogo {
+  width: 150px;
+}
+
+@media screen and (max-width: 767px) {
+  .matchDetails-container {
+    width: 90%;
+  }
+  .competingTeamLogo {
+    width: 100px;
+  }
+}
+
+.competingTeam {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-weight: 500;
+  font-size: 26px;
+}
+
+.result {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.matchStatus {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-weight: 500;
+  font-size: 26px;
+}
+
+.loss {
+  color: #e31a1a;
+}
+
+.won {
+  color: #18ed66;
+}

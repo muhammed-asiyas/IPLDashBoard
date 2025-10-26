@@ -1,0 +1,109 @@
+.latest-match-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.latestmatch-heading {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-weight: bold;
+  font-size: 30px;
+}
+
+.latest-match-box {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e293b;
+  border-radius: 12px;
+  padding: 20px;
+  width: 100%;
+}
+
+@media screen and (max-width: 767px) {
+  .latest-match-box {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.competing-team {
+  font-family: 'Bree Serif';
+  font-weight: 500;
+  font-size: 40px;
+  color: #ffffff;
+}
+
+.date {
+  font-family: 'Bree Serif';
+  font-weight: 500;
+  font-size: 28px;
+  color: #ffffff;
+}
+
+.venue {
+  font-family: 'Bree Serif';
+  font-weight: 500;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+.result {
+  font-family: 'Bree Serif';
+  font-weight: 500;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+.heading-details {
+  display: flex;
+  align-self: flex-end;
+  font-family: 'Bree Serif';
+  font-weight: 500;
+  font-size: 26px;
+  color: #ffffff;
+}
+
+.details-item {
+  display: flex;
+  align-self: flex-end;
+  font-family: 'Bree Serif';
+  font-weight: 500;
+  font-size: 14px;
+  color: #ffffff;
+}
+
+.details-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.competing-team-logo {
+  width: 100px;
+}
+
+.match-sm-venue {
+  display: flex;
+  flex-direction: column;
+}
+
+@media screen and (max-width: 767px) {
+  .match-sm-venue {
+    display: flex;
+    align-items: center;
+  }
+  .competing-team-logo {
+    width: 80px;
+  }
+  .details-item {
+    font-size: 10px;
+  }
+  .heading-details {
+    font-size: 20px;
+  }
+  .result {
+    font-size: 12px;
+  }
+}

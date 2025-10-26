@@ -1,0 +1,62 @@
+.teamMatches-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-right: 26px;
+  padding-left: 26px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  min-height: 100vh;
+}
+
+.RCB {
+  background-image: linear-gradient(to bottom, #a4261d, black);
+}
+
+.KKR {
+  background-image: linear-gradient(to bottom, #5755a7, black);
+}
+
+.KXP {
+  background-image: linear-gradient(to bottom, #d91c1f, black);
+}
+
+.CSK {
+  background-image: linear-gradient(to bottom, #f7db00, black);
+}
+
+.RR {
+  background-image: linear-gradient(to bottom, #da237b, black);
+}
+
+.MI {
+  background-image: linear-gradient(to bottom, #13418b, black);
+}
+
+.SH {
+  background-image: linear-gradient(to bottom, #f26d22, black);
+}
+
+.DC {
+  background-image: linear-gradient(to bottom, #4f5db0, black);
+}
+
+.team-banner-image {
+  width: 100%;
+}
+
+.loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #1e293b;
+}
+
+.recent-match-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 100%;
+}

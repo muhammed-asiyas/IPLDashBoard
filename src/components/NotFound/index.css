@@ -1,0 +1,16 @@
+.not-found {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
+  background-size: cover;
+  min-height: 100vh;
+}
+
+.not-found-head {
+    color: #ffffff;
+    font-size: 40px;
+    font-family: "Bree Serif";
+    font-weight: bold;
+}
